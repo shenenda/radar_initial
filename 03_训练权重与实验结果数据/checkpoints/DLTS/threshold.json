@@ -1,0 +1,6 @@
+{
+  "selected_threshold": 0.5690174102783203,
+  "best_epoch": 103,
+  "selection_split": "frontend_val",
+  "objective": "F1"
+}

@@ -1,0 +1,90 @@
+{
+  "protocol_name": "paper6f_v2",
+  "sequence_length": 6,
+  "feature_dim": 11,
+  "train_samples": 80000,
+  "val_samples": 20000,
+  "test_samples": 0,
+  "positive_train_samples": 40000,
+  "negative_train_samples": 40000,
+  "candidate_eval_positive_samples": 10000,
+  "candidate_eval_negative_samples": 10000,
+  "seed": 20261214,
+  "dt": 5.0,
+  "num_targets": 25,
+  "scene_eval_targets": 25,
+  "scene_monte_carlo_runs": 50,
+  "ghost_tracks_per_target": 0,
+  "clutter_lambdas": [
+    50,
+    100,
+    150,
+    200,
+    250
+  ],
+  "eval_samples_per_lambda": 20000,
+  "measurement_noise_std": 10.0,
+  "region_size": 100000.0,
+  "scene_geometry": "square",
+  "radar_range_m": 141421.35623730952,
+  "range_noise_std": 20.0,
+  "target_region_factor": 0.18,
+  "target_region_bands": null,
+  "clutter_region_radius_m": null,
+  "angle_noise_std_deg": 0.1,
+  "speed_bins": [
+    [
+      100.0,
+      300.0
+    ],
+    [
+      300.0,
+      500.0
+    ],
+    [
+      500.0,
+      700.0
+    ],
+    [
+      700.0,
+      900.0
+    ],
+    [
+      900.0,
+      1100.0
+    ]
+  ],
+  "positive_speed_min": 100.0,
+  "positive_speed_max": 1100.0,
+  "positive_acc_min": -0.5,
+  "positive_acc_max": 4.5,
+  "positive_yaw_min_deg": -2.0,
+  "positive_yaw_max_deg": 2.0,
+  "negative_acc_min": -5.0,
+  "negative_acc_max": 45.0,
+  "negative_yaw_min_deg": -20.0,
+  "negative_yaw_max_deg": 20.0,
+  "false_replacement_radius": 1800.0,
+  "ghost_position_noise_std": 25.0,
+  "candidate_max_speed": 1300.0,
+  "candidate_max_acc": 500.0,
+  "candidate_max_yaw_rate_deg": 20.0,
+  "candidate_position_slack_m": 500.0,
+  "gate_mode": "range_scaled",
+  "gate_sigma_range_m": 20.0,
+  "gate_sigma_angle_deg": 0.1,
+  "gate_lateral_acc_cap": 70.0,
+  "gate_speed_data_max": 1212.5,
+  "candidate_max_neighbors": null,
+  "scene_candidate_limit": null,
+  "scene_score_threshold": 0.5,
+  "batch_size": 64,
+  "epochs": 200,
+  "early_stop_patience": 20,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "hidden_dim": 64,
+  "dropout": 0.2,
+  "local_clutter_protocol": null,
+  "local_clutter_mu": 0.0
+}

@@ -1,0 +1,33 @@
+{
+  "best_epoch": 43,
+  "epochs_run": 68,
+  "best_threshold": 0.1,
+  "val_scene_best": {
+    "threshold": 0.1,
+    "Pt": 0.9552,
+    "Pf_paper": 0.024509803921568627,
+    "F1": 0.9652384801940178,
+    "TP": 3582,
+    "FP": 90,
+    "total": 3672,
+    "target": 3750
+  },
+  "val_node_at_0p5": {
+    "threshold": 0.5,
+    "TP": 3512.0,
+    "FP": 90.0,
+    "FN": 163.0,
+    "TN": 3139.0,
+    "Pt": 0.9556462585034013,
+    "TDR": 0.9556462585034013,
+    "Pf_paper": 0.02498611882287618,
+    "FDR": 0.02498611882287618,
+    "FPR_candidate": 0.027872406317745433,
+    "precision": 0.9750138811771238,
+    "F1": 0.9652329256561769
+  },
+  "conflict_loss_weight": 0.5,
+  "conflict_margin": 0.5,
+  "node_dim": 16,
+  "edge_dim": 8
+}

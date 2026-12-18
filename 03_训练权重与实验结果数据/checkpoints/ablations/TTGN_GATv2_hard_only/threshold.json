@@ -1,0 +1,6 @@
+{
+  "selected_threshold": 0.175,
+  "best_epoch": 20,
+  "selection_split": "graph_val",
+  "objective": "scene_greedy_F1"
+}

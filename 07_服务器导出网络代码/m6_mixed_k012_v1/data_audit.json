@@ -1,0 +1,449 @@
+{
+  "m6_k0": {
+    "roles": {},
+    "quotas": {
+      "frontend_train": {
+        "50": {
+          "supply": {
+            "true": 10000,
+            "switch": 16000,
+            "mixed": 14267,
+            "clutter": 3
+          },
+          "selected": {
+            "true": 8000,
+            "switch": 4000,
+            "mixed": 4000,
+            "clutter": 0
+          }
+        },
+        "100": {
+          "supply": {
+            "true": 10000,
+            "switch": 16000,
+            "mixed": 15988,
+            "clutter": 105
+          },
+          "selected": {
+            "true": 8000,
+            "switch": 3971,
+            "mixed": 3971,
+            "clutter": 58
+          }
+        },
+        "150": {
+          "supply": {
+            "true": 10000,
+            "switch": 16000,
+            "mixed": 16000,
+            "clutter": 1439
+          },
+          "selected": {
+            "true": 8000,
+            "switch": 3600,
+            "mixed": 3600,
+            "clutter": 800
+          }
+        },
+        "200": {
+          "supply": {
+            "true": 10000,
+            "switch": 16000,
+            "mixed": 16000,
+            "clutter": 7756
+          },
+          "selected": {
+            "true": 8000,
+            "switch": 3600,
+            "mixed": 3600,
+            "clutter": 800
+          }
+        },
+        "250": {
+          "supply": {
+            "true": 10000,
+            "switch": 16000,
+            "mixed": 16000,
+            "clutter": 15837
+          },
+          "selected": {
+            "true": 8000,
+            "switch": 3600,
+            "mixed": 3600,
+            "clutter": 800
+          }
+        }
+      },
+      "frontend_val": {
+        "50": {
+          "supply": {
+            "true": 2500,
+            "switch": 4000,
+            "mixed": 3586,
+            "clutter": 0
+          },
+          "selected": {
+            "true": 2000,
+            "switch": 1000,
+            "mixed": 1000,
+            "clutter": 0
+          }
+        },
+        "100": {
+          "supply": {
+            "true": 2500,
+            "switch": 4000,
+            "mixed": 4000,
+            "clutter": 37
+          },
+          "selected": {
+            "true": 2000,
+            "switch": 993,
+            "mixed": 993,
+            "clutter": 14
+          }
+        },
+        "150": {
+          "supply": {
+            "true": 2500,
+            "switch": 4000,
+            "mixed": 4000,
+            "clutter": 309
+          },
+          "selected": {
+            "true": 2000,
+            "switch": 900,
+            "mixed": 900,
+            "clutter": 200
+          }
+        },
+        "200": {
+          "supply": {
+            "true": 2500,
+            "switch": 4000,
+            "mixed": 4000,
+            "clutter": 1921
+          },
+          "selected": {
+            "true": 2000,
+            "switch": 900,
+            "mixed": 900,
+            "clutter": 200
+          }
+        },
+        "250": {
+          "supply": {
+            "true": 2500,
+            "switch": 4000,
+            "mixed": 4000,
+            "clutter": 3964
+          },
+          "selected": {
+            "true": 2000,
+            "switch": 900,
+            "mixed": 900,
+            "clutter": 200
+          }
+        }
+      }
+    }
+  },
+  "m6_k1": {
+    "roles": {},
+    "quotas": {
+      "frontend_train": {
+        "50": {
+          "supply": {
+            "true": 10000,
+            "switch": 16000,
+            "mixed": 14267,
+            "clutter": 3
+          },
+          "selected": {
+            "true": 8000,
+            "switch": 4000,
+            "mixed": 4000,
+            "clutter": 0
+          }
+        },
+        "100": {
+          "supply": {
+            "true": 10000,
+            "switch": 16000,
+            "mixed": 16000,
+            "clutter": 108
+          },
+          "selected": {
+            "true": 8000,
+            "switch": 3971,
+            "mixed": 3971,
+            "clutter": 58
+          }
+        },
+        "150": {
+          "supply": {
+            "true": 10000,
+            "switch": 16000,
+            "mixed": 16000,
+            "clutter": 1438
+          },
+          "selected": {
+            "true": 8000,
+            "switch": 3600,
+            "mixed": 3600,
+            "clutter": 800
+          }
+        },
+        "200": {
+          "supply": {
+            "true": 10000,
+            "switch": 16000,
+            "mixed": 16000,
+            "clutter": 7756
+          },
+          "selected": {
+            "true": 8000,
+            "switch": 3600,
+            "mixed": 3600,
+            "clutter": 800
+          }
+        },
+        "250": {
+          "supply": {
+            "true": 10000,
+            "switch": 16000,
+            "mixed": 16000,
+            "clutter": 15848
+          },
+          "selected": {
+            "true": 8000,
+            "switch": 3600,
+            "mixed": 3600,
+            "clutter": 800
+          }
+        }
+      },
+      "frontend_val": {
+        "50": {
+          "supply": {
+            "true": 2500,
+            "switch": 4000,
+            "mixed": 3586,
+            "clutter": 0
+          },
+          "selected": {
+            "true": 2000,
+            "switch": 1000,
+            "mixed": 1000,
+            "clutter": 0
+          }
+        },
+        "100": {
+          "supply": {
+            "true": 2500,
+            "switch": 4000,
+            "mixed": 4000,
+            "clutter": 37
+          },
+          "selected": {
+            "true": 2000,
+            "switch": 993,
+            "mixed": 993,
+            "clutter": 14
+          }
+        },
+        "150": {
+          "supply": {
+            "true": 2500,
+            "switch": 4000,
+            "mixed": 4000,
+            "clutter": 323
+          },
+          "selected": {
+            "true": 2000,
+            "switch": 900,
+            "mixed": 900,
+            "clutter": 200
+          }
+        },
+        "200": {
+          "supply": {
+            "true": 2500,
+            "switch": 4000,
+            "mixed": 4000,
+            "clutter": 1929
+          },
+          "selected": {
+            "true": 2000,
+            "switch": 900,
+            "mixed": 900,
+            "clutter": 200
+          }
+        },
+        "250": {
+          "supply": {
+            "true": 2500,
+            "switch": 4000,
+            "mixed": 4000,
+            "clutter": 3962
+          },
+          "selected": {
+            "true": 2000,
+            "switch": 900,
+            "mixed": 900,
+            "clutter": 200
+          }
+        }
+      }
+    }
+  },
+  "m6_k2": {
+    "roles": {},
+    "quotas": {
+      "frontend_train": {
+        "50": {
+          "supply": {
+            "true": 10000,
+            "switch": 16000,
+            "mixed": 14267,
+            "clutter": 3
+          },
+          "selected": {
+            "true": 8000,
+            "switch": 4000,
+            "mixed": 4000,
+            "clutter": 0
+          }
+        },
+        "100": {
+          "supply": {
+            "true": 10000,
+            "switch": 16000,
+            "mixed": 16000,
+            "clutter": 107
+          },
+          "selected": {
+            "true": 8000,
+            "switch": 3971,
+            "mixed": 3971,
+            "clutter": 58
+          }
+        },
+        "150": {
+          "supply": {
+            "true": 10000,
+            "switch": 16000,
+            "mixed": 16000,
+            "clutter": 1472
+          },
+          "selected": {
+            "true": 8000,
+            "switch": 3600,
+            "mixed": 3600,
+            "clutter": 800
+          }
+        },
+        "200": {
+          "supply": {
+            "true": 10000,
+            "switch": 16000,
+            "mixed": 16000,
+            "clutter": 7775
+          },
+          "selected": {
+            "true": 8000,
+            "switch": 3600,
+            "mixed": 3600,
+            "clutter": 800
+          }
+        },
+        "250": {
+          "supply": {
+            "true": 10000,
+            "switch": 16000,
+            "mixed": 16000,
+            "clutter": 15853
+          },
+          "selected": {
+            "true": 8000,
+            "switch": 3600,
+            "mixed": 3600,
+            "clutter": 800
+          }
+        }
+      },
+      "frontend_val": {
+        "50": {
+          "supply": {
+            "true": 2500,
+            "switch": 4000,
+            "mixed": 3586,
+            "clutter": 0
+          },
+          "selected": {
+            "true": 2000,
+            "switch": 1000,
+            "mixed": 1000,
+            "clutter": 0
+          }
+        },
+        "100": {
+          "supply": {
+            "true": 2500,
+            "switch": 4000,
+            "mixed": 4000,
+            "clutter": 37
+          },
+          "selected": {
+            "true": 2000,
+            "switch": 993,
+            "mixed": 993,
+            "clutter": 14
+          }
+        },
+        "150": {
+          "supply": {
+            "true": 2500,
+            "switch": 4000,
+            "mixed": 4000,
+            "clutter": 313
+          },
+          "selected": {
+            "true": 2000,
+            "switch": 900,
+            "mixed": 900,
+            "clutter": 200
+          }
+        },
+        "200": {
+          "supply": {
+            "true": 2500,
+            "switch": 4000,
+            "mixed": 4000,
+            "clutter": 1951
+          },
+          "selected": {
+            "true": 2000,
+            "switch": 900,
+            "mixed": 900,
+            "clutter": 200
+          }
+        },
+        "250": {
+          "supply": {
+            "true": 2500,
+            "switch": 4000,
+            "mixed": 4000,
+            "clutter": 3959
+          },
+          "selected": {
+            "true": 2000,
+            "switch": 900,
+            "mixed": 900,
+            "clutter": 200
+          }
+        }
+      }
+    }
+  }
+}
